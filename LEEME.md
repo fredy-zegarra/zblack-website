@@ -353,7 +353,7 @@ más sobrio y formal.
 ### Página
 - **Encabezado:** escudo de la Municipalidad Provincial de Arequipa en lugar del
   logo de Ahora Nación; rótulo «Concejo Provincial · Arequipa»; menú Trayectoria ·
-  Gestión · Obras · Concejo Provincial y botón «Horizonte 2030».
+  Gestión · Obras · Concejo Provincial y un botón destacado a la derecha.
 - **Portada:** «Experiencia y compromiso al servicio de Arequipa», nueva fotografía
   en formato circular y las mismas cuatro cifras de gestión.
 - **Trayectoria:** la última etapa pasa a ser «2027–2030 · Regidor provincial de
@@ -367,8 +367,7 @@ más sobrio y formal.
   sus declaraciones públicas (Diario Correo, 2/10/2026; Diario El Pueblo,
   21/09/2026): central C5 metropolitana, cerco interdistrital, transporte, orden
   urbano y ambiente, fiscalización y transparencia.
-- **Horizonte 2030** (`#horizonte`, reemplaza «Elección»): cierre deliberadamente
-  enigmático sobre 2030, sin anunciar ninguna candidatura.
+- **Sección de cierre** en granate, antes del pie de página (reemplaza «Elección»).
 - **Pie de página:** «Sitio informativo personal. No es un canal oficial de la
   Municipalidad Provincial de Arequipa.»
 - **Paleta:** granate tomado de la nueva fotografía (bloque al final de la hoja de
@@ -383,15 +382,12 @@ La base pasa de 71 a **75 preguntas** y de 12 a 13 capítulos:
   resultado, proclamación (JEE, 3/11/2026), inicio de funciones, qué hace un
   regidor (Ley 27972), conformación del concejo y por qué no es teniente alcalde.
 - «Propuestas para Arequipa» pasa a «Agenda en el Concejo Provincial».
-- Nuevo capítulo «Horizonte 2030» con respuestas que no confirman ni descartan una
-  postulación a la alcaldía.
 - Nueva entrada «¿Qué hizo como alcalde?» con el balance resumido.
 - Las respuestas sobre la gestión distrital pasan a tiempo pasado.
 - Corrección: de 400 a 1,700 intervenciones mensuales es un aumento de ~325%
   (antes decía «superior al 500%»); ahora dice «superior al 300%».
 - Chat: saludo, despedida y mensajes de ayuda actualizados; sugerencias iniciales
-  nuevas, incluida «¿Postulará a la alcaldía de Arequipa en 2030?»; sinónimos
-  nuevos (concejal, consejero, regiduría, postulará…).
+  nuevas; sinónimos nuevos (concejal, consejero, regiduría…).
 
 ### Archivos
 Los archivos de la aplicación cambiaron de nombre para que ningún navegador
@@ -406,7 +402,7 @@ muestre la versión vieja guardada en caché:
 - HTML pre-renderizado generado a partir del render real de React: la hidratación
   no produce errores y el DOM queda idéntico (no hay reversión de contenido).
 - `assets/app-local.js` regenerado; el sitio y el chat funcionan con doble clic.
-- Chat probado con más de 30 preguntas (2030, regidor, C5, elecciones, obras por año,
+- Chat probado con más de 30 preguntas (regidor, C5, elecciones, obras por año,
   edad, teniente alcalde, etc.).
 
 ### Ajuste: todas las obras culminadas (diciembre 2026)
@@ -422,3 +418,36 @@ muestre la versión vieja guardada en caché:
   fuente y el RAG (incluida «¿Qué obras están en ejecución?» → ninguna).
 - Los archivos de la aplicación cambiaron otra vez de nombre (`*-Zb1208hy.js`); estado de obras fechado al 8 de diciembre de 2026
   para evitar versiones guardadas en caché.
+
+---
+
+## Actualización del 10 de diciembre de 2026: «Victoria histórica»
+
+Cambios puntuales; el resto del sitio (portada, trayectoria, obras, concejo, pie)
+quedó exactamente igual.
+
+- **«Victoria histórica»** (`#victoria`): ocupa el mismo lugar y el mismo estilo
+  granate de la sección de cierre anterior, que se retiró. Resume la sesión
+  extraordinaria del 30 de noviembre de 2026 (Ordenanza N.° 12-2026-MDJLBYR,
+  horario de locales nocturnos hasta las 2:00 a. m., votación 5 a 4, Indecopi,
+  línea de tiempo 2023–2026) con la foto de la sesión
+  (`__l5e/assets-v1/c30e1126-sesion-extraordinaria/`). Fuentes: Diario Correo
+  (2/12/2026), Diario El Pueblo (1/12/2026) y Revelación (1/12/2026). El botón del
+  encabezado ahora dice «Victoria histórica» y lleva a esta sección.
+- **Lema:** «Fredy Zegarra Black, Experiencia y Compromiso.» (en la sección nueva y
+  en el chat). Ya no figuran «Arequipa merece más» ni «Orden y Seguridad» como lema.
+- **Logros (solo se agregó):** 3 cifras nuevas (quedan 9), viñetas nuevas en las
+  áreas II, III, V y VI y dos áreas nuevas: «VII. Salud, niñez y adultos mayores» y
+  «VIII. Reconocimientos a la gestión».
+- **Chat:** de 75 a 83 preguntas; nuevo capítulo «La victoria del 30 de noviembre
+  de 2026»; se retiraron las 2 preguntas sobre 2030 y la sugerencia sobre una
+  postulación; ante preguntas sobre futuras candidaturas responde solo con su
+  labor de regidor 2027-2030.
+- **Foto principal:** nueva imagen con el escudo de Arequipa en
+  `__l5e/assets-v1/7e1d2a90-fredy-zegarra-black/` (reemplaza la anterior, que
+  llevaba el sello «Orden y Seguridad»).
+- **Archivos:** `assets/index-Zb1210vc.js`, `assets/routes-Zb1210vc.js`,
+  `assets/styles-Zb1210vb.css` (nombres nuevos para evitar caché); `app-local.js`
+  regenerado. HTML pre-renderizado desde un render completo de React: hidratación
+  sin errores y DOM idéntico; probado en servidor y con doble clic.
+
